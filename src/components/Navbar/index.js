@@ -31,7 +31,7 @@ function Navbar() {
         </nav>
 
         <div className="navbar-icons">
-          <button type="button" className="hamburger">
+          <button type="button">
             <CgProfile />
           </button>
           <button type="button">
